@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": "demo1",
+      "name": "Demo Runner",
+      "email": "demo@runprotect.test",
+      "passwordHash": "$2a$10$F.6m0i6kzGqYqgqYj4Zz.e1yYSLkQjQd4J0wy3oP6zq7xZQ2u6m0K",
+      "avatarUrl": null,
+      "createdAt": 0
+    }
+  ],
+  "runs": []
+}
